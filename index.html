@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="사고 싶은 물건을 바로 사지 않고 며칠 맡겨 두는 충동구매 방지 앱">
+  <meta name="theme-color" content="#5B2A5E">
+  <meta property="og:title" content="살까 말까 보관함">
+  <meta property="og:description" content="사고 싶은 건 바로 사지 말고, 여기 3일만 맡겨 두세요.">
+  <title>살까 말까 보관함</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="entry" hidden>
+  <div class="in">
+    <svg width="72" height="72" viewBox="0 0 40 40" aria-hidden="true"><rect x="12" y="3" width="16" height="5" rx="2" fill="#F6D9D3"/><path d="M10 10h20a3 3 0 0 1 3 3v19a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5V13a3 3 0 0 1 3-3z" fill="#fff" stroke="#F6D9D3" stroke-width="2"/><path d="M8 24h24v8a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#E0677A"/><circle cx="20" cy="18" r="3" fill="#5B2A5E"/></svg>
+    <h1>살까 말까<br>보관함</h1>
+    <p class="lead">사고 싶은 건 바로 사지 말고, 여기 3일만 맡겨 두세요.</p>
+    <div class="pts">
+      <div class="pt"><b>1</b><span>사고 싶은 물건과 그 순간의 기분을 담아요.</span></div>
+      <div class="pt"><b>2</b><span>정한 기간이 지나면 "아직도 사고 싶어?"라고 다시 물어봐요.</span></div>
+      <div class="pt"><b>3</b><span>안 산 금액은 '아낀 돈'으로 쌓이고, 내 충동구매 패턴을 알려 줘요.</span></div>
+    </div>
+    <form id="ef">
+      <label class="f"><span style="color:#EBD7EA">닉네임</span><input type="text" id="enick" maxlength="12" required placeholder="불릴 이름을 적어 주세요"></label>
+      <button class="btn pri block" type="submit">시작하기</button>
+      <button class="btn alt block" type="button" id="eguest">예시 데이터로 둘러보기</button>
+    </form>
+    <p class="foot">입력한 내용은 이 기기의 브라우저에만 저장돼요.</p>
+  </div>
+</div>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="12" y="3" width="16" height="5" rx="2" fill="#5B2A5E"/><path d="M10 10h20a3 3 0 0 1 3 3v19a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5V13a3 3 0 0 1 3-3z" fill="#F6D9D3" stroke="#5B2A5E" stroke-width="2"/><path d="M8 24h24v8a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#E0677A"/><circle cx="20" cy="18" r="3" fill="#5B2A5E"/></svg>살까 말까 보관함</div>
+    <div class="row"><span class="hello" id="hello"></span><button class="btn sm ghost" id="logout" type="button">나가기</button></div>
+  </header>
+
+  <section class="hero" aria-label="아낀 돈">
+    <div>
+      <small>사고 싶은 마음을 참아서 아낀 돈</small>
+      <div class="big" id="saved">0원</div>
+      <p id="savedSub">3일 기다린 뒤 안 사기로 한 금액이에요.</p>
+    </div>
+    <svg id="jar" viewBox="0 0 120 150" aria-hidden="true"></svg>
+  </section>
+  <div class="goal" id="goal"></div>
+  <div class="stats">
+    <div class="stat"><b id="sWait">0</b><span>기다리는 중</span></div>
+    <div class="stat"><b id="sSkip">0</b><span>안 산 물건</span></div>
+    <div class="stat"><b id="sRate">0%</b><span>참은 비율</span></div>
+  </div>
+
+<nav class="tabs" role="tablist">
+    <button class="tab on" data-t="decide" role="tab">결정할 시간<i id="nDecide">0</i></button>
+    <button class="tab" data-t="wait" role="tab">기다리는 중</button>
+    <button class="tab" data-t="log" role="tab">기록</button>
+  </nav>
+  <div id="list"></div>
+
+<h2>나의 충동구매 패턴</h2>
+  <div class="card bars" id="pattern"></div>
+  <p class="demo">입력한 내용은 이 브라우저에만 저장돼요. <button class="btn sm ghost" id="reset" type="button">예시 데이터로 초기화</button></p>
+</div>
+<button class="btn pri fab" id="add" type="button">+ 사고 싶은 물건 담기</button>
+<div id="cele" hidden></div>
+<div id="toast" role="status"></div>
+<div id="sheet"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
