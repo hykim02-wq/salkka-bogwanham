@@ -78,3 +78,7 @@ textarea{min-height:70px;resize:vertical}input:focus,textarea:focus{border-color
 .cf{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:fall linear forwards;z-index:1}
 @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
 @keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}#cele .box{animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+
+/* 유리병 크기 고정 (모바일 Safari에서 SVG가 커지는 문제 수정) */
+#jar{display:block;width:120px;height:150px;max-width:100%;justify-self:end}
+@media (max-width:420px){.hero{grid-template-columns:minmax(0,1fr) 92px}#jar{width:92px;height:115px}}
