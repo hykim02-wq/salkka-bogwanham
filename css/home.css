@@ -121,3 +121,54 @@ details p{padding:0 20px 18px;color:var(--ink2)}
 .flinks{display:flex;flex-wrap:wrap;gap:6px 18px;margin:16px 0}
 .flinks a{color:#EBD7EA;text-decoration:none;font-size:15px}.flinks a:hover{color:#fff}
 .copy{font-size:13px;color:#B99BB7}
+
+/* ===== 러블리 · 고급 테마 ===== */
+:root{--bg:#FFF7F8;--ink:#3A2233;--ink2:#6E5868;--ink3:#A6909F;--line:#F6E3E8;--plum:#7A2E57;--plumd:#4E1B38;--blush:#FDE3EA;--rose:#EE7FA0;--mint:#5DB89F;--gold:#C8A46E}
+body{background:var(--bg)}
+h1,h2,.tile b,.rcard .q{font-family:'Gowun Batang',serif;font-weight:700;letter-spacing:-.01em}
+h3{letter-spacing:-.01em}
+.btn{border-radius:999px}
+.btn.pri{background:var(--rose);border-color:var(--rose);box-shadow:0 8px 20px rgba(238,127,160,.35)}
+.btn.pri:hover{background:#E86B90}
+.btn.ghost{border-color:rgba(255,255,255,.55)}
+.nav{background:rgba(255,247,248,.9)}
+.brand img{width:34px;height:34px}
+/* 첫 화면: 베리 위에 은은한 핑크 빛 */
+.hero{position:relative;background:radial-gradient(60% 80% at 85% 20%,rgba(238,127,160,.45),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(200,164,110,.18),transparent 60%),var(--plum)}
+.hero .in{position:relative;z-index:1}
+.eyebrow{background:rgba(255,255,255,.14);color:#FFE6EE;border:1px solid rgba(255,255,255,.2)}
+.lead{color:#F6DCE7}
+.badges li{border-radius:999px;background:rgba(255,255,255,.1)}
+.badges li::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:7px;vertical-align:2px}
+.spark{position:absolute;fill:#FFE6EE;opacity:.8;z-index:0}
+.spark.s1{width:22px;top:16%;left:47%}
+.spark.s2{width:14px;top:70%;left:6%;fill:var(--gold)}
+.spark.s3{width:20px;top:12%;right:6%;fill:#F4A6BC}
+@media (prefers-reduced-motion:no-preference){.spark{animation:twinkle 3s ease-in-out infinite}.spark.s2{animation-delay:1s}.spark.s3{animation-delay:2s}}
+@keyframes twinkle{50%{opacity:.35;transform:scale(.8)}}
+.ph{border-radius:34px;border:7px solid #fff;box-shadow:0 24px 50px rgba(78,27,56,.35)}
+/* 카드: 둥글고 부드러운 그림자 */
+.card,.feat,.tile,details{border-radius:26px;border-color:var(--line);box-shadow:0 10px 30px rgba(122,46,87,.06)}
+.feat b{background:var(--blush);color:var(--plum)}
+.feat.hl,.tile.big{background:linear-gradient(160deg,#8A3863,var(--plum));border-color:var(--plum);box-shadow:0 14px 30px rgba(122,46,87,.25)}
+.feat.hl b{background:#fff;color:var(--plum)}
+.band.alt{background:#fff}
+.band{position:relative}
+.sub{color:var(--ink2)}
+.chip{border-radius:999px;border-color:var(--line)}
+.chip.on{background:var(--plum);border-color:var(--plum)}
+input[type=text]{border-radius:16px;border-color:var(--line);background:#FFFBFC}
+.rcard{border-radius:30px;background:linear-gradient(160deg,#8A3863,var(--plumd));box-shadow:0 18px 40px rgba(122,46,87,.25)}
+.rcard.empty{background:#FFFBFC;border-color:#F6D3DD;box-shadow:none}
+.rcard .memo{border-left-color:var(--gold)}
+.bar{background:#F9E8ED}
+.bar i{background:linear-gradient(90deg,var(--rose),var(--plum))}
+.hb .bar i{background:linear-gradient(90deg,#9BD3C2,var(--mint))}
+.note{color:var(--plum)}
+.persona article{background:var(--blush);border-radius:26px}
+.persona article:nth-child(2){background:#FBE9DF}
+.persona article:nth-child(3){background:#EFE6F6}
+.privacy div{border-top:0;background:#FFFBFC;border:1px solid var(--line);border-radius:22px;padding:18px}
+summary::after{color:var(--rose)}
+.foot{background:var(--plumd)}
+.foot .brand img{width:30px;height:30px}
