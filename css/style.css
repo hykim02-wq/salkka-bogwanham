@@ -145,3 +145,6 @@ input:focus,textarea:focus{border-color:var(--rose);box-shadow:3px 3px 0 var(--r
 #cele{background:rgba(74,44,53,.97)}
 #cele .amt{color:var(--butter)}
 #cele .eq span{background:#fff;color:var(--ink);border:2px solid var(--ink);font-family:'Jua',sans-serif}
+.fab,.fab:active{transform:translateX(-50%)}
+.fab:active{box-shadow:2px 2px 0 var(--ink)}
+.tab{white-space:nowrap;padding:10px 4px}.tab i{display:inline-block}
