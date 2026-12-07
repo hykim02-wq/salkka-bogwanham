@@ -50,13 +50,13 @@ SNS 광고와 한정 할인으로 물건을 바로 사는 일이 잦아졌습니
 
 ```
 salkka-bogwanham/
-├── index.html          # 소개 페이지 (기능, 써 보기, 기기별 사용법, FAQ)
+├── index.html          # 소개 페이지
 ├── app.html            # 앱 화면
 ├── css/
 │   ├── home.css        # 소개 페이지 스타일
 │   └── style.css       # 앱 스타일
 ├── js/
-│   ├── home.js         # 소개 페이지 체험 기능
+│   ├── home.js         # 소개 페이지 미리 맡겨 보기
 │   └── app.js          # 상태 관리, 렌더링, 이벤트 처리
 └── assets/
     ├── logo.svg        # 로고

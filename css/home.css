@@ -172,3 +172,9 @@ input[type=text]{border-radius:16px;border-color:var(--line);background:#FFFBFC}
 summary::after{color:var(--rose)}
 .foot{background:var(--plumd)}
 .foot .brand img{width:30px;height:30px}
+.moments-t{font-family:'Gowun Batang',serif;font-size:22px;margin:36px 0 12px}
+.persona h3{font-size:17px}
+.promise{display:flex;gap:16px;align-items:center;margin-top:24px;background:var(--blush);border-radius:26px;padding:20px 24px}
+.promise img{flex:none;background:#fff;border-radius:18px;padding:6px}
+.promise p{color:var(--ink2)}.promise b{color:var(--plum)}
+.slogan{font-family:'Gowun Batang',serif;color:#fff;margin-top:10px;font-size:17px}

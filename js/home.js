@@ -28,7 +28,7 @@
     if (!name || !price) return;
     const won = price.toLocaleString('ko-KR') + '원';
     $('#dResult').innerHTML = `<div class="rcard">
-      <small>3일 뒤 보관함에서 받을 질문</small>
+      <small>3일 뒤 도착할 편지</small>
       <div class="memo">3일 전의 내가 남긴 메모<br><b>"${esc(mood)} 때문에 ${esc(name)}을(를) 담았어요"</b></div>
       <div class="q">지금도 ${esc(won)}을 쓰고 싶어요?</div>
       <small>안 사면 이만큼 아껴요</small>
