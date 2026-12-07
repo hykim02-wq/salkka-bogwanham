@@ -3,70 +3,188 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="사고 싶은 물건을 바로 사지 않고 며칠 맡겨 두는 충동구매 방지 앱">
+  <meta name="description" content="사고 싶은 물건을 바로 사지 않고 며칠 맡겨 두는 충동구매 방지 웹앱">
   <meta name="theme-color" content="#5B2A5E">
   <meta property="og:title" content="살까 말까 보관함">
   <meta property="og:description" content="사고 싶은 건 바로 사지 말고, 여기 3일만 맡겨 두세요.">
-  <title>살까 말까 보관함</title>
+  <title>살까 말까 보관함 — 사고 싶은 마음, 3일만 맡겨 두세요</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
-<div id="entry" hidden>
+
+<header class="nav">
   <div class="in">
-    <svg width="72" height="72" viewBox="0 0 40 40" aria-hidden="true"><rect x="12" y="3" width="16" height="5" rx="2" fill="#F6D9D3"/><path d="M10 10h20a3 3 0 0 1 3 3v19a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5V13a3 3 0 0 1 3-3z" fill="#fff" stroke="#F6D9D3" stroke-width="2"/><path d="M8 24h24v8a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#E0677A"/><circle cx="20" cy="18" r="3" fill="#5B2A5E"/></svg>
-    <h1>살까 말까<br>보관함</h1>
-    <p class="lead">사고 싶은 건 바로 사지 말고, 여기 3일만 맡겨 두세요.</p>
-    <div class="pts">
-      <div class="pt"><b>1</b><span>사고 싶은 물건과 그 순간의 기분을 담아요.</span></div>
-      <div class="pt"><b>2</b><span>정한 기간이 지나면 "아직도 사고 싶어?"라고 다시 물어봐요.</span></div>
-      <div class="pt"><b>3</b><span>안 산 금액은 '아낀 돈'으로 쌓이고, 내 충동구매 패턴을 알려 줘요.</span></div>
-    </div>
-    <form id="ef">
-      <label class="f"><span style="color:#EBD7EA">닉네임</span><input type="text" id="enick" maxlength="12" required placeholder="불릴 이름을 적어 주세요"></label>
-      <button class="btn pri block" type="submit">시작하기</button>
-      <button class="btn alt block" type="button" id="eguest">예시 데이터로 둘러보기</button>
-    </form>
-    <p class="foot">입력한 내용은 이 기기의 브라우저에만 저장돼요.</p>
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="30" height="30">살까 말까 보관함</a>
+    <nav class="menu" aria-label="페이지 메뉴">
+      <a href="#features">기능</a>
+      <a href="#try">써 보기</a>
+      <a href="#report">기록 예시</a>
+      <a href="#install">기기별 사용법</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="btn pri sm" href="app.html">바로 쓰기</a>
   </div>
-</div>
-<div class="wrap">
-  <header class="top">
-    <div class="brand"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="12" y="3" width="16" height="5" rx="2" fill="#5B2A5E"/><path d="M10 10h20a3 3 0 0 1 3 3v19a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5V13a3 3 0 0 1 3-3z" fill="#F6D9D3" stroke="#5B2A5E" stroke-width="2"/><path d="M8 24h24v8a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="#E0677A"/><circle cx="20" cy="18" r="3" fill="#5B2A5E"/></svg>살까 말까 보관함</div>
-    <div class="row"><span class="hello" id="hello"></span><button class="btn sm ghost" id="logout" type="button">나가기</button></div>
-  </header>
+</header>
 
-  <section class="hero" aria-label="아낀 돈">
-    <div>
-      <small>사고 싶은 마음을 참아서 아낀 돈</small>
-      <div class="big" id="saved">0원</div>
-      <p id="savedSub">3일 기다린 뒤 안 사기로 한 금액이에요.</p>
+<main id="top">
+
+  <section class="hero">
+    <div class="in hero-grid">
+      <div>
+        <p class="eyebrow">충동구매 방지 보관함</p>
+        <h1>사고 싶은 마음,<br>3일만 맡겨 두세요</h1>
+        <p class="lead">결제 버튼 대신 보관함에 먼저 담아 두세요. 며칠 뒤 담을 때 쓴 메모를 다시 보여 드리고 "지금도 사고 싶어요?"라고 물어볼게요. 안 산 돈은 여행 같은 목표로 모입니다.</p>
+        <div class="row">
+          <a class="btn pri" href="app.html">브라우저에서 바로 쓰기</a>
+          <a class="btn ghost" href="#install">홈 화면에 추가하기</a>
+        </div>
+        <ul class="badges">
+          <li>회원가입 없음</li><li>모든 기능 무료</li><li>기록은 내 기기에만 저장</li>
+        </ul>
+      </div>
+      <div class="phones">
+        <img class="ph back" src="assets/screenshots/04-celebrate.png" alt="참기 성공 화면">
+        <img class="ph front" src="assets/screenshots/02-home.png" alt="메인 화면">
+      </div>
     </div>
-    <svg id="jar" viewBox="0 0 120 150" width="120" height="150" aria-hidden="true"></svg>
   </section>
-  <div class="goal" id="goal"></div>
-  <div class="stats">
-    <div class="stat"><b id="sWait">0</b><span>기다리는 중</span></div>
-    <div class="stat"><b id="sSkip">0</b><span>안 산 물건</span></div>
-    <div class="stat"><b id="sRate">0%</b><span>참은 비율</span></div>
+
+  <section class="band" id="features">
+    <div class="in">
+      <h2>이렇게 참게 도와줘요</h2>
+      <p class="sub">담기부터 패턴 분석까지, 충동구매를 다섯 단계로 끊어 냅니다.</p>
+      <div class="grid5">
+        <article class="feat"><b>1</b><h3>담기</h3><p>물건, 가격, 사고 싶은 이유와 그 순간의 기분을 메모로 남겨요.</p></article>
+        <article class="feat"><b>2</b><h3>기다리기</h3><p>1일, 3일, 7일 중 기다릴 기간을 골라 보관함에 맡겨요.</p></article>
+        <article class="feat hl"><b>3</b><h3>다시 묻기</h3><p>기간이 지나면 담을 때 쓴 메모를 보여 주고 다시 물어봐요.</p></article>
+        <article class="feat"><b>4</b><h3>아낀 돈</h3><p>안 산 금액이 쌓여 목표 달성률이 올라가요.</p></article>
+        <article class="feat"><b>5</b><h3>패턴 분석</h3><p>어떤 기분일 때 충동구매를 하는지 알려 줘요.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="try">
+    <div class="in try-grid">
+      <div>
+        <h2>지금 사고 싶은 거, 하나 적어 보세요</h2>
+        <p class="sub">이 칸은 체험용이에요. 실제로 맡기려면 '바로 쓰기'에서 담아 주세요.</p>
+        <form id="demo" class="card">
+          <label class="f"><span>물건 이름</span><input type="text" id="dName" maxlength="30" placeholder="예) 가죽 크로스백" required></label>
+          <label class="f"><span>가격 (원)</span><input type="text" id="dPrice" inputmode="numeric" placeholder="59,000" required></label>
+          <span class="lab">지금 기분</span>
+          <div class="chips" id="dMood">
+            <button type="button" class="chip on" data-v="스트레스">스트레스</button>
+            <button type="button" class="chip" data-v="기분 전환">기분 전환</button>
+            <button type="button" class="chip" data-v="할인 중">할인 중</button>
+            <button type="button" class="chip" data-v="진짜 필요">진짜 필요</button>
+          </div>
+          <button class="btn plum block" type="submit">보관함에 맡겨 보기</button>
+        </form>
+      </div>
+      <div class="result" id="dResult" aria-live="polite">
+        <div class="rcard empty">
+          <p>왼쪽에 적으면<br>3일 뒤 받을 질문을 미리 보여 드려요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="report">
+    <div class="in">
+      <h2>쌓이면 내 소비 습관이 보여요</h2>
+      <p class="sub">한 달 동안 쓴 경우의 기록 화면 예시예요. 아래 숫자는 예시입니다.</p>
+      <div class="dash">
+        <div class="tile big"><span>이번 달 아낀 돈</span><b>186,000원</b><small>커피 41잔만큼</small></div>
+        <div class="tile"><span>참은 비율</span><b>67%</b><small>9개 중 6개 안 삼</small></div>
+        <div class="tile"><span>목표: 제주도 여행</span><b>37%</b><div class="bar"><i style="width:37%"></i></div></div>
+        <div class="tile wide">
+          <span>담은 이유별로 결국 안 산 비율</span>
+          <div class="hb"><em>스트레스</em><div class="bar"><i style="width:100%"></i></div><strong>3/3</strong></div>
+          <div class="hb"><em>남들이 다 사서</em><div class="bar"><i style="width:100%"></i></div><strong>1/1</strong></div>
+          <div class="hb"><em>기분 전환</em><div class="bar"><i style="width:50%"></i></div><strong>1/2</strong></div>
+          <div class="hb"><em>진짜 필요</em><div class="bar"><i style="width:0%"></i></div><strong>0/1</strong></div>
+          <p class="note">스트레스 받을 때 담은 물건은 3일 뒤 하나도 안 샀어요.</p>
+        </div>
+      </div>
+      <div class="persona">
+        <article><h3>대학생</h3><p>시험 끝난 날, 과제 마감 전날의 '보상 쇼핑'을 멈춰요.</p></article>
+        <article><h3>직장인</h3><p>야근하고 돌아오는 길, 광고 보고 담은 물건을 걸러 내요.</p></article>
+        <article><h3>자취생</h3><p>타임딜, 라이브 방송 한정 할인에 흔들릴 때 한 번 더 생각해요.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="install">
+    <div class="in">
+      <h2>내 기기에서 앱처럼 쓰기</h2>
+      <p class="sub">설치 파일 없이, 홈 화면에 추가하면 앱처럼 바로 열려요.</p>
+      <div class="dev">
+        <article class="card">
+          <h3>아이폰</h3>
+          <ol>
+            <li>Safari로 '바로 쓰기'를 엽니다.</li>
+            <li>아래 공유 버튼을 누릅니다.</li>
+            <li>'홈 화면에 추가'를 누릅니다.</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>갤럭시</h3>
+          <ol>
+            <li>Chrome으로 '바로 쓰기'를 엽니다.</li>
+            <li>오른쪽 위 ⋮ 메뉴를 누릅니다.</li>
+            <li>'홈 화면에 추가'를 누릅니다.</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>PC</h3>
+          <ol>
+            <li>Chrome이나 Edge로 '바로 쓰기'를 엽니다.</li>
+            <li>주소창 오른쪽 설치 아이콘을 누릅니다.</li>
+            <li>아이콘이 없으면 즐겨찾기에 추가합니다.</li>
+          </ol>
+        </article>
+        <article class="card qr">
+          <img src="assets/qr-app.png" alt="앱 바로가기 QR 코드" width="132" height="132">
+          <p>PC에서 보고 있다면<br>휴대폰 카메라로 찍어 바로 여세요.</p>
+        </article>
+      </div>
+      <div class="privacy">
+        <div><h3>서버 저장 없음</h3><p>기록은 지금 쓰는 브라우저에만 저장돼요.</p></div>
+        <div><h3>가입·광고 없음</h3><p>닉네임만 정하면 바로 시작해요.</p></div>
+        <div><h3>모든 기능 무료</h3><p>유료 기능이 따로 없어요.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq">
+    <div class="in narrow">
+      <h2>자주 묻는 질문</h2>
+      <details open><summary>정말 3일을 기다려야 하나요?</summary><p>1일, 3일, 7일 중 고를 수 있어요. 시간이 지나 감정이 가라앉은 뒤 다시 판단하는 것이 핵심이라, 비싼 물건일수록 길게 두는 것을 추천해요.</p></details>
+      <details><summary>'아낀 돈'은 실제로 돈이 모이는 건가요?</summary><p>아니요. 안 사기로 한 금액을 기록해 보여 주는 거예요. 실제 저축 통장으로 옮기면 목표에 더 빨리 가까워져요.</p></details>
+      <details><summary>휴대폰과 PC 기록이 이어지나요?</summary><p>아직은 아니에요. 기록이 서버 없이 각 기기의 브라우저에 저장되기 때문이에요. 기기 간 동기화는 다음 버전에서 준비하고 있어요.</p></details>
+      <details><summary>기간이 지나면 알림이 오나요?</summary><p>지금은 알림이 없어요. 앱을 다시 열면 '결정할 시간' 탭에 표시돼요. 푸시 알림은 개선 예정이에요.</p></details>
+      <details><summary>브라우저 기록을 지우면 어떻게 되나요?</summary><p>보관함 기록도 함께 지워져요. 방문 기록 삭제 시 '사이트 데이터'를 빼고 지우면 기록이 남아요.</p></details>
+      <details><summary>'살게요'를 누르면 실패인가요?</summary><p>아니요. 며칠 고민하고 산 건 충동구매가 아니라 고른 구매예요. 잘 쓰시면 돼요.</p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="in">
+    <div class="brand"><img src="assets/logo.svg" alt="" width="26" height="26">살까 말까 보관함 <small>웹 1.0</small></div>
+    <nav class="flinks">
+      <a href="app.html">바로 쓰기</a>
+      <a href="#install">기기별 사용법</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="https://github.com/hykim02-wq/salkka-bogwanham">GitHub</a>
+    </nav>
+    <p class="copy">한성대학교 비즈니스컨설팅학과 · 김화영 · AI를 이용한 나만의 앱 만들기</p>
   </div>
+</footer>
 
-<nav class="tabs" role="tablist">
-    <button class="tab on" data-t="decide" role="tab">결정할 시간<i id="nDecide">0</i></button>
-    <button class="tab" data-t="wait" role="tab">기다리는 중</button>
-    <button class="tab" data-t="log" role="tab">기록</button>
-  </nav>
-  <div id="list"></div>
-
-<h2>나의 충동구매 패턴</h2>
-  <div class="card bars" id="pattern"></div>
-  <p class="demo">입력한 내용은 이 브라우저에만 저장돼요. <button class="btn sm ghost" id="reset" type="button">예시 데이터로 초기화</button></p>
-</div>
-<button class="btn pri fab" id="add" type="button">+ 사고 싶은 물건 담기</button>
-<div id="cele" hidden></div>
-<div id="toast" role="status"></div>
-<div id="sheet"></div>
-<script src="js/app.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

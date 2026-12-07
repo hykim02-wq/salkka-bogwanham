@@ -4,7 +4,8 @@
 
 충동구매를 줄이기 위한 모바일 웹앱입니다. 사고 싶은 물건을 바로 결제하지 않고 정한 기간 동안 보관한 뒤, 기간이 지나면 "지금도 사고 싶어요?"라고 다시 묻습니다. 안 산 금액은 '아낀 돈'으로 쌓여 원하는 목표에 쓰도록 돕습니다.
 
-**데모:** https://hykim02-wq.github.io/salkka-bogwanham/
+**소개 페이지:** https://hykim02-wq.github.io/salkka-bogwanham/  
+**앱 바로 쓰기:** https://hykim02-wq.github.io/salkka-bogwanham/app.html
 
 <p>
   <img src="assets/screenshots/01-entry.png" width="200" alt="접속 화면">
@@ -49,10 +50,13 @@ SNS 광고와 한정 할인으로 물건을 바로 사는 일이 잦아졌습니
 
 ```
 salkka-bogwanham/
-├── index.html          # 화면 구조
+├── index.html          # 소개 페이지 (기능, 써 보기, 기기별 사용법, FAQ)
+├── app.html            # 앱 화면
 ├── css/
-│   └── style.css       # 스타일
+│   ├── home.css        # 소개 페이지 스타일
+│   └── style.css       # 앱 스타일
 ├── js/
+│   ├── home.js         # 소개 페이지 체험 기능
 │   └── app.js          # 상태 관리, 렌더링, 이벤트 처리
 └── assets/
     ├── logo.svg        # 로고
@@ -61,7 +65,7 @@ salkka-bogwanham/
 
 ## 실행 방법
 
-별도 설치 없이 `index.html`을 브라우저로 열면 실행됩니다.
+별도 설치 없이 `index.html`(소개)이나 `app.html`(앱)을 브라우저로 열면 실행됩니다.
 
 ## 한계와 개선 방향
 
