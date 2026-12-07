@@ -122,59 +122,113 @@ details p{padding:0 20px 18px;color:var(--ink2)}
 .flinks a{color:#EBD7EA;text-decoration:none;font-size:15px}.flinks a:hover{color:#fff}
 .copy{font-size:13px;color:#B99BB7}
 
-/* ===== 러블리 · 고급 테마 ===== */
-:root{--bg:#FFF7F8;--ink:#3A2233;--ink2:#6E5868;--ink3:#A6909F;--line:#F6E3E8;--plum:#7A2E57;--plumd:#4E1B38;--blush:#FDE3EA;--rose:#EE7FA0;--mint:#5DB89F;--gold:#C8A46E}
-body{background:var(--bg)}
-h1,h2,.tile b,.rcard .q{font-family:'Gowun Batang',serif;font-weight:700;letter-spacing:-.01em}
-h3{letter-spacing:-.01em}
-.btn{border-radius:999px}
-.btn.pri{background:var(--rose);border-color:var(--rose);box-shadow:0 8px 20px rgba(238,127,160,.35)}
-.btn.pri:hover{background:#E86B90}
-.btn.ghost{border-color:rgba(255,255,255,.55)}
-.nav{background:rgba(255,247,248,.9)}
-.brand img{width:34px;height:34px}
-/* 첫 화면: 베리 위에 은은한 핑크 빛 */
-.hero{position:relative;background:radial-gradient(60% 80% at 85% 20%,rgba(238,127,160,.45),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(200,164,110,.18),transparent 60%),var(--plum)}
-.hero .in{position:relative;z-index:1}
-.eyebrow{background:rgba(255,255,255,.14);color:#FFE6EE;border:1px solid rgba(255,255,255,.2)}
-.lead{color:#F6DCE7}
-.badges li{border-radius:999px;background:rgba(255,255,255,.1)}
-.badges li::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:7px;vertical-align:2px}
-.spark{position:absolute;fill:#FFE6EE;opacity:.8;z-index:0}
-.spark.s1{width:22px;top:16%;left:47%}
-.spark.s2{width:14px;top:70%;left:6%;fill:var(--gold)}
-.spark.s3{width:20px;top:12%;right:6%;fill:#F4A6BC}
-@media (prefers-reduced-motion:no-preference){.spark{animation:twinkle 3s ease-in-out infinite}.spark.s2{animation-delay:1s}.spark.s3{animation-delay:2s}}
-@keyframes twinkle{50%{opacity:.35;transform:scale(.8)}}
-.ph{border-radius:34px;border:7px solid #fff;box-shadow:0 24px 50px rgba(78,27,56,.35)}
-/* 카드: 둥글고 부드러운 그림자 */
-.card,.feat,.tile,details{border-radius:26px;border-color:var(--line);box-shadow:0 10px 30px rgba(122,46,87,.06)}
-.feat b{background:var(--blush);color:var(--plum)}
-.feat.hl,.tile.big{background:linear-gradient(160deg,#8A3863,var(--plum));border-color:var(--plum);box-shadow:0 14px 30px rgba(122,46,87,.25)}
-.feat.hl b{background:#fff;color:var(--plum)}
-.band.alt{background:#fff}
-.band{position:relative}
-.sub{color:var(--ink2)}
-.chip{border-radius:999px;border-color:var(--line)}
-.chip.on{background:var(--plum);border-color:var(--plum)}
-input[type=text]{border-radius:16px;border-color:var(--line);background:#FFFBFC}
-.rcard{border-radius:30px;background:linear-gradient(160deg,#8A3863,var(--plumd));box-shadow:0 18px 40px rgba(122,46,87,.25)}
-.rcard.empty{background:#FFFBFC;border-color:#F6D3DD;box-shadow:none}
-.rcard .memo{border-left-color:var(--gold)}
-.bar{background:#F9E8ED}
-.bar i{background:linear-gradient(90deg,var(--rose),var(--plum))}
-.hb .bar i{background:linear-gradient(90deg,#9BD3C2,var(--mint))}
-.note{color:var(--plum)}
-.persona article{background:var(--blush);border-radius:26px}
-.persona article:nth-child(2){background:#FBE9DF}
-.persona article:nth-child(3){background:#EFE6F6}
-.privacy div{border-top:0;background:#FFFBFC;border:1px solid var(--line);border-radius:22px;padding:18px}
-summary::after{color:var(--rose)}
-.foot{background:var(--plumd)}
-.foot .brand img{width:30px;height:30px}
 .moments-t{font-family:'Gowun Batang',serif;font-size:22px;margin:36px 0 12px}
 .persona h3{font-size:17px}
 .promise{display:flex;gap:16px;align-items:center;margin-top:24px;background:var(--blush);border-radius:26px;padding:20px 24px}
 .promise img{flex:none;background:#fff;border-radius:18px;padding:6px}
 .promise p{color:var(--ink2)}.promise b{color:var(--plum)}
 .slogan{font-family:'Gowun Batang',serif;color:#fff;margin-top:10px;font-size:17px}
+
+/* ===== 깜찍 뽀짝 테마 ===== */
+:root{--bg:#FFF5F8;--ink:#4A2C35;--ink2:#7A5C66;--ink3:#A88F98;--line:#4A2C35;--plum:#4A2C35;--plumd:#4A2C35;--blush:#FFD6E2;--rose:#FF8FB1;--pink:#FF8FB1;--pinkl:#FFD6E2;--butter:#FFE9A8;--mint:#BFEBDC;--mintd:#4FB99A;--lilac:#E5D8FF;--sky:#D3EBFF}
+body{background:var(--bg) radial-gradient(#FFD6E2 1.4px,transparent 1.6px) 0 0/22px 22px;font-family:'Gowun Dodum','Pretendard Variable',Pretendard,sans-serif;color:var(--ink)}
+h1,h2,h3,.brand,.btn,.tile b,.rcard .q,.feat b,summary,.moments-t,.slogan,.bubble,.eyebrow{font-family:'Jua','Pretendard Variable',sans-serif;font-weight:400;letter-spacing:0}
+h1{font-size:clamp(40px,7vw,64px);line-height:1.15}
+h2{font-size:clamp(28px,4.5vw,40px)}
+.sub,.lead{color:var(--ink2)}
+/* 스티커 버튼 */
+.btn{border:2.5px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink);font-size:17px;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.pri{background:var(--pink);border-color:var(--ink);color:var(--ink)}
+.btn.pri:hover{background:#FF7AA3}
+.btn.plum{background:var(--butter);border-color:var(--ink);color:var(--ink)}
+.btn.ghost{background:#fff;border-color:var(--ink);color:var(--ink)}
+/* 상단 */
+.nav{background:rgba(255,245,248,.92);border-bottom:2.5px solid var(--ink)}
+.brand{font-size:20px}
+.menu a{font-family:'Jua',sans-serif;font-size:16px;color:var(--ink)}
+.menu a:hover{background:var(--butter)}
+/* 첫 화면 */
+.hero{position:relative;background:var(--pinkl);color:var(--ink);padding:56px 0 90px}
+.hero .lead{color:var(--ink2)}
+.eyebrow{background:#fff;color:var(--ink);border:2.5px solid var(--ink);box-shadow:2px 2px 0 var(--ink);font-size:15px}
+.badges li{background:#fff;color:var(--ink);border:2px solid var(--ink);font-size:14px}
+.badges li::before{content:'♥';width:auto;height:auto;background:none;color:var(--pink);margin-right:6px;vertical-align:0}
+.spark{fill:#fff;opacity:1}
+.spark.s2{fill:var(--butter)}.spark.s3{fill:var(--pink)}
+.phones{height:440px}
+.mascot{position:absolute;left:0;bottom:10px;width:230px;z-index:3}
+@media (prefers-reduced-motion:no-preference){.mascot{animation:bob 2.6s ease-in-out infinite}}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-2deg)}}
+.bubble{position:absolute;left:150px;top:20px;z-index:4;background:#fff;border:2.5px solid var(--ink);border-radius:22px;padding:10px 16px;font-size:18px;line-height:1.25;box-shadow:3px 3px 0 var(--ink);transform:rotate(-4deg)}
+.bubble::after{content:'';position:absolute;left:22px;bottom:-12px;width:18px;height:18px;background:#fff;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg)}
+.ph{border:4px solid var(--ink);border-radius:30px;box-shadow:6px 6px 0 var(--ink);width:200px}
+.ph.front{right:10px;top:20px;transform:rotate(4deg);z-index:2}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:46px;fill:var(--bg)}
+@media(max-width:760px){.phones{height:360px}.mascot{width:180px;left:4%}.bubble{left:150px;top:0}.ph{width:160px}.ph.front{left:auto;right:4%;top:30px}}
+/* 공통 카드 = 스티커 */
+.band{padding:76px 0}
+.band.alt{background:transparent}
+.card,.feat,.tile,details,.rcard,.persona article,.promise{border:2.5px solid var(--ink);border-radius:26px;box-shadow:5px 5px 0 var(--ink)}
+.card{background:#fff}
+/* 보관함 이야기 */
+.feat{background:#fff}
+.feat:nth-child(1){background:var(--butter)}.feat:nth-child(2){background:var(--sky)}.feat:nth-child(4){background:var(--mint)}.feat:nth-child(5){background:var(--lilac)}
+.feat b{background:#fff;color:var(--ink);border:2.5px solid var(--ink);font-size:18px;width:40px;height:40px}
+.feat p{color:var(--ink2)}
+.feat.hl{background:var(--pink);border-color:var(--ink);color:var(--ink);transform:rotate(-2deg) translateY(-6px)}
+.feat.hl b{background:#fff;color:var(--ink)}.feat.hl p{color:var(--ink)}
+.feat h3{font-size:22px}
+/* 맡겨 보기 */
+input[type=text]{border:2.5px solid var(--ink);border-radius:16px;background:#FFFBFC;font-family:inherit}
+input:focus{border-color:var(--pink);box-shadow:3px 3px 0 var(--pink)}
+label.f span,.lab{color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;font-weight:400}
+.chip{border:2px solid var(--ink);font-family:'Jua',sans-serif;font-weight:400;font-size:16px;background:#fff}
+.chip.on{background:var(--pink);border-color:var(--ink);color:var(--ink)}
+.rcard{background:#fff;color:var(--ink)}
+.rcard small{color:var(--ink2);font-family:'Jua',sans-serif;font-size:16px}
+.rcard .memo{background:var(--butter);border:2px dashed var(--ink);border-radius:16px;padding:12px 14px;color:var(--ink)}
+.rcard .q{color:var(--ink);font-size:28px}
+.rcard .eq span{background:var(--mint);border:2px solid var(--ink);color:var(--ink);font-family:'Jua',sans-serif}
+.rcard.empty{background:#fff;border-style:dashed;box-shadow:none;color:var(--ink2);font-family:'Jua',sans-serif;font-size:20px}
+/* 한 달 뒤의 나 */
+.tile{background:#fff}
+.tile span{color:var(--ink2);font-family:'Jua',sans-serif;font-size:16px}
+.tile.big{background:var(--pink);border-color:var(--ink);color:var(--ink)}.tile.big span,.tile.big small{color:var(--ink)}
+.tile:nth-child(2){background:var(--butter)}.tile:nth-child(3){background:var(--sky)}
+.bar{height:14px;background:#fff;border:2px solid var(--ink)}
+.bar i{background:var(--pink)}
+.hb .bar i{background:var(--mintd)}
+.hb em,.hb strong{font-family:'Jua',sans-serif;font-weight:400}
+.note{color:var(--ink);font-family:'Jua',sans-serif;font-weight:400;font-size:18px;background:var(--butter);display:inline-block;padding:4px 12px;border-radius:999px;border:2px solid var(--ink)}
+.moments-t{font-family:'Jua',sans-serif;font-size:26px}
+.persona article{background:#fff}
+.persona article:nth-child(1){background:var(--lilac)}.persona article:nth-child(2){background:var(--butter)}.persona article:nth-child(3){background:var(--mint)}
+.persona h3{font-size:20px}
+/* 내 폰에 두기 */
+.dev .card:nth-child(1){background:#fff}.dev .card:nth-child(2){background:#fff}.dev .card:nth-child(3){background:#fff}
+.dev .qr{background:var(--pinkl)}
+.dev .qr img{border:2.5px solid var(--ink);border-radius:14px}
+.dev h3{font-size:22px}
+.promise{background:var(--butter)}
+.promise img{border:2.5px solid var(--ink)}
+.promise b{color:var(--ink)}
+/* 궁금해요 */
+details{background:#fff;box-shadow:4px 4px 0 var(--ink)}
+details[open]{background:#FFFBEE}
+summary{font-size:19px}
+summary::after{color:var(--ink);font-family:'Jua',sans-serif}
+/* 하단 */
+.foot{background:var(--ink);color:#FFD6E2;border-top:0}
+.foot .brand{color:#fff}
+.slogan{font-family:'Jua',sans-serif;font-size:20px;color:var(--butter)}
+.flinks a{color:#FFD6E2;font-family:'Jua',sans-serif;font-size:16px}
+.hero .in{position:relative;z-index:1}
+.spark{position:absolute;z-index:0;stroke:var(--ink);stroke-width:1.5}
+.spark.s1{width:30px;top:14%;left:46%}
+.spark.s2{width:22px;top:72%;left:5%}
+.spark.s3{width:28px;top:10%;right:5%}
+@media (prefers-reduced-motion:no-preference){.spark{animation:twinkle 2.4s ease-in-out infinite}.spark.s2{animation-delay:.8s}.spark.s3{animation-delay:1.6s}}
+@keyframes twinkle{50%{transform:scale(.75) rotate(15deg)}}
+@media(max-width:760px){.spark.s1{top:auto;bottom:40%;left:auto;right:8%}}
