@@ -122,12 +122,12 @@ details p{padding:0 20px 18px;color:var(--ink2)}
 .flinks a{color:#EBD7EA;text-decoration:none;font-size:15px}.flinks a:hover{color:#fff}
 .copy{font-size:13px;color:#B99BB7}
 
-.moments-t{font-family:'Gowun Batang',serif;font-size:22px;margin:36px 0 12px}
+.moments-t{font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-size:22px;margin:36px 0 12px}
 .persona h3{font-size:17px}
 .promise{display:flex;gap:16px;align-items:center;margin-top:24px;background:var(--blush);border-radius:26px;padding:20px 24px}
 .promise img{flex:none;background:#fff;border-radius:18px;padding:6px}
 .promise p{color:var(--ink2)}.promise b{color:var(--plum)}
-.slogan{font-family:'Gowun Batang',serif;color:#fff;margin-top:10px;font-size:17px}
+.slogan{font-family:'NanumSquareRound','Pretendard Variable',sans-serif;color:#fff;margin-top:10px;font-size:17px}
 
 /* ===== 깜찍 뽀짝 테마 ===== */
 :root{--bg:#FFF5F8;--ink:#4A2C35;--ink2:#7A5C66;--ink3:#A88F98;--line:#4A2C35;--plum:#4A2C35;--plumd:#4A2C35;--blush:#FFD6E2;--rose:#FF8FB1;--pink:#FF8FB1;--pinkl:#FFD6E2;--butter:#FFE9A8;--mint:#BFEBDC;--mintd:#4FB99A;--lilac:#E5D8FF;--sky:#D3EBFF}
