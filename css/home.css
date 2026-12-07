@@ -131,8 +131,8 @@ details p{padding:0 20px 18px;color:var(--ink2)}
 
 /* ===== 깜찍 뽀짝 테마 ===== */
 :root{--bg:#FFF5F8;--ink:#4A2C35;--ink2:#7A5C66;--ink3:#A88F98;--line:#4A2C35;--plum:#4A2C35;--plumd:#4A2C35;--blush:#FFD6E2;--rose:#FF8FB1;--pink:#FF8FB1;--pinkl:#FFD6E2;--butter:#FFE9A8;--mint:#BFEBDC;--mintd:#4FB99A;--lilac:#E5D8FF;--sky:#D3EBFF}
-body{background:var(--bg) radial-gradient(#FFD6E2 1.4px,transparent 1.6px) 0 0/22px 22px;font-family:'Gowun Dodum','Pretendard Variable',Pretendard,sans-serif;color:var(--ink)}
-h1,h2,h3,.brand,.btn,.tile b,.rcard .q,.feat b,summary,.moments-t,.slogan,.bubble,.eyebrow{font-family:'Jua','Pretendard Variable',sans-serif;font-weight:400;letter-spacing:0}
+body{background:var(--bg) radial-gradient(#FFD6E2 1.4px,transparent 1.6px) 0 0/22px 22px;font-family:'NanumSquareRound','Pretendard Variable',Pretendard,sans-serif;color:var(--ink)}
+h1,h2,h3,.brand,.btn,.tile b,.rcard .q,.feat b,summary,.moments-t,.slogan,.bubble,.eyebrow{font-family:'NanumSquareRound','Pretendard Variable','Pretendard Variable',sans-serif;font-weight:400;letter-spacing:0}
 h1{font-size:clamp(40px,7vw,64px);line-height:1.15}
 h2{font-size:clamp(28px,4.5vw,40px)}
 .sub,.lead{color:var(--ink2)}
@@ -147,7 +147,7 @@ h2{font-size:clamp(28px,4.5vw,40px)}
 /* 상단 */
 .nav{background:rgba(255,245,248,.92);border-bottom:2.5px solid var(--ink)}
 .brand{font-size:20px}
-.menu a{font-family:'Jua',sans-serif;font-size:16px;color:var(--ink)}
+.menu a{font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-size:16px;color:var(--ink)}
 .menu a:hover{background:var(--butter)}
 /* 첫 화면 */
 .hero{position:relative;background:var(--pinkl);color:var(--ink);padding:56px 0 90px}
@@ -183,26 +183,26 @@ h2{font-size:clamp(28px,4.5vw,40px)}
 /* 맡겨 보기 */
 input[type=text]{border:2.5px solid var(--ink);border-radius:16px;background:#FFFBFC;font-family:inherit}
 input:focus{border-color:var(--pink);box-shadow:3px 3px 0 var(--pink)}
-label.f span,.lab{color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;font-weight:400}
-.chip{border:2px solid var(--ink);font-family:'Jua',sans-serif;font-weight:400;font-size:16px;background:#fff}
+label.f span,.lab{color:var(--ink);font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-size:16px;font-weight:400}
+.chip{border:2px solid var(--ink);font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-weight:400;font-size:16px;background:#fff}
 .chip.on{background:var(--pink);border-color:var(--ink);color:var(--ink)}
 .rcard{background:#fff;color:var(--ink)}
-.rcard small{color:var(--ink2);font-family:'Jua',sans-serif;font-size:16px}
+.rcard small{color:var(--ink2);font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-size:16px}
 .rcard .memo{background:var(--butter);border:2px dashed var(--ink);border-radius:16px;padding:12px 14px;color:var(--ink)}
 .rcard .q{color:var(--ink);font-size:28px}
-.rcard .eq span{background:var(--mint);border:2px solid var(--ink);color:var(--ink);font-family:'Jua',sans-serif}
-.rcard.empty{background:#fff;border-style:dashed;box-shadow:none;color:var(--ink2);font-family:'Jua',sans-serif;font-size:20px}
+.rcard .eq span{background:var(--mint);border:2px solid var(--ink);color:var(--ink);font-family:'NanumSquareRound','Pretendard Variable',sans-serif}
+.rcard.empty{background:#fff;border-style:dashed;box-shadow:none;color:var(--ink2);font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-size:20px}
 /* 한 달 뒤의 나 */
 .tile{background:#fff}
-.tile span{color:var(--ink2);font-family:'Jua',sans-serif;font-size:16px}
+.tile span{color:var(--ink2);font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-size:16px}
 .tile.big{background:var(--pink);border-color:var(--ink);color:var(--ink)}.tile.big span,.tile.big small{color:var(--ink)}
 .tile:nth-child(2){background:var(--butter)}.tile:nth-child(3){background:var(--sky)}
 .bar{height:14px;background:#fff;border:2px solid var(--ink)}
 .bar i{background:var(--pink)}
 .hb .bar i{background:var(--mintd)}
-.hb em,.hb strong{font-family:'Jua',sans-serif;font-weight:400}
-.note{color:var(--ink);font-family:'Jua',sans-serif;font-weight:400;font-size:18px;background:var(--butter);display:inline-block;padding:4px 12px;border-radius:999px;border:2px solid var(--ink)}
-.moments-t{font-family:'Jua',sans-serif;font-size:26px}
+.hb em,.hb strong{font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-weight:400}
+.note{color:var(--ink);font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-weight:400;font-size:18px;background:var(--butter);display:inline-block;padding:4px 12px;border-radius:999px;border:2px solid var(--ink)}
+.moments-t{font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-size:26px}
 .persona article{background:#fff}
 .persona article:nth-child(1){background:var(--lilac)}.persona article:nth-child(2){background:var(--butter)}.persona article:nth-child(3){background:var(--mint)}
 .persona h3{font-size:20px}
@@ -218,12 +218,12 @@ label.f span,.lab{color:var(--ink);font-family:'Jua',sans-serif;font-size:16px;f
 details{background:#fff;box-shadow:4px 4px 0 var(--ink)}
 details[open]{background:#FFFBEE}
 summary{font-size:19px}
-summary::after{color:var(--ink);font-family:'Jua',sans-serif}
+summary::after{color:var(--ink);font-family:'NanumSquareRound','Pretendard Variable',sans-serif}
 /* 하단 */
 .foot{background:var(--ink);color:#FFD6E2;border-top:0}
 .foot .brand{color:#fff}
-.slogan{font-family:'Jua',sans-serif;font-size:20px;color:var(--butter)}
-.flinks a{color:#FFD6E2;font-family:'Jua',sans-serif;font-size:16px}
+.slogan{font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-size:20px;color:var(--butter)}
+.flinks a{color:#FFD6E2;font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-size:16px}
 .hero .in{position:relative;z-index:1}
 .spark{position:absolute;z-index:0;stroke:var(--ink);stroke-width:1.5}
 .spark.s1{width:30px;top:14%;left:46%}
@@ -232,3 +232,8 @@ summary::after{color:var(--ink);font-family:'Jua',sans-serif}
 @media (prefers-reduced-motion:no-preference){.spark{animation:twinkle 2.4s ease-in-out infinite}.spark.s2{animation-delay:.8s}.spark.s3{animation-delay:1.6s}}
 @keyframes twinkle{50%{transform:scale(.75) rotate(15deg)}}
 @media(max-width:760px){.spark.s1{top:auto;bottom:40%;left:auto;right:8%}}
+
+/* 글꼴: 나눔스퀘어라운드 (불러오지 못하면 Pretendard) */
+body{font-family:'NanumSquareRound','Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+h1,h2,h3,.brand,.btn,.tab,.chip,.price,.stat b,.hero .big,#cele .amt,#entry h1,.ask b,.lab,label.f span,.tag,.ic,#saved,.tile b,.rcard .q,.feat b,summary,.moments-t,.slogan,.bubble,.eyebrow,.menu a,.note,.hb em,.hb strong,.tile span,.rcard small,.rcard .eq span,.flinks a,.persona h3,#cele .eq span,#entry .pt b,.rcard.empty{font-weight:800;letter-spacing:-.01em}
+.tab,.chip,.menu a,.tile span,.rcard small,.flinks a,.hb em{font-weight:700}

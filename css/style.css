@@ -86,8 +86,8 @@ textarea{min-height:70px;resize:vertical}input:focus,textarea:focus{border-color
 
 /* ===== 깜찍 뽀짝 테마 ===== */
 :root{--bg:#FFF5F8;--ink:#4A2C35;--ink2:#7A5C66;--ink3:#A88F98;--line:#4A2C35;--plum:#4A2C35;--blush:#FFD6E2;--rose:#FF8FB1;--mint:#4FB99A;--mints:#BFEBDC;--amber:#E0A23A;--ambs:#FFE9A8;--butter:#FFE9A8;--sky:#D3EBFF;--lilac:#E5D8FF}
-body{background:var(--bg) radial-gradient(#FFD6E2 1.4px,transparent 1.6px) 0 0/22px 22px;font-family:'Gowun Dodum','Pretendard Variable',Pretendard,sans-serif;color:var(--ink)}
-.brand,h2,h3,.btn,.tab,.chip,.price,.stat b,.hero .big,#cele .amt,#entry h1,.ask b,.lab,label.f span,.tag,.ic,#saved{font-family:'Jua','Pretendard Variable',sans-serif;font-weight:400}
+body{background:var(--bg) radial-gradient(#FFD6E2 1.4px,transparent 1.6px) 0 0/22px 22px;font-family:'NanumSquareRound','Pretendard Variable',Pretendard,sans-serif;color:var(--ink)}
+.brand,h2,h3,.btn,.tab,.chip,.price,.stat b,.hero .big,#cele .amt,#entry h1,.ask b,.lab,label.f span,.tag,.ic,#saved{font-family:'NanumSquareRound','Pretendard Variable','Pretendard Variable',sans-serif;font-weight:400}
 .brand{font-size:19px}
 .btn{border:2.5px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink);color:var(--ink);background:#fff}
 .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
@@ -134,7 +134,7 @@ input:focus,textarea:focus{border-color:var(--rose);box-shadow:3px 3px 0 var(--r
 #entry .entry-logo{background:#fff;border:2.5px solid var(--ink);border-radius:28px;padding:8px;width:96px;height:96px;box-shadow:4px 4px 0 var(--ink)}
 #entry .pt{background:#fff;border:2.5px solid var(--ink);border-radius:20px;box-shadow:3px 3px 0 var(--ink)}
 #entry .pt:nth-child(1){background:var(--butter)}#entry .pt:nth-child(2){background:var(--mints)}#entry .pt:nth-child(3){background:var(--lilac)}
-#entry .pt b{background:#fff;color:var(--ink);border:2px solid var(--ink);font-family:'Jua',sans-serif;font-weight:400}
+#entry .pt b{background:#fff;color:var(--ink);border:2px solid var(--ink);font-family:'NanumSquareRound','Pretendard Variable',sans-serif;font-weight:400}
 #entry .pt span{color:var(--ink)}
 #entry label.f span{color:var(--ink)!important}
 #entry .alt{background:#fff;color:var(--ink);border-color:var(--ink)}
@@ -144,7 +144,12 @@ input:focus,textarea:focus{border-color:var(--rose);box-shadow:3px 3px 0 var(--r
 /* 참기 성공 */
 #cele{background:rgba(74,44,53,.97)}
 #cele .amt{color:var(--butter)}
-#cele .eq span{background:#fff;color:var(--ink);border:2px solid var(--ink);font-family:'Jua',sans-serif}
+#cele .eq span{background:#fff;color:var(--ink);border:2px solid var(--ink);font-family:'NanumSquareRound','Pretendard Variable',sans-serif}
 .fab,.fab:active{transform:translateX(-50%)}
 .fab:active{box-shadow:2px 2px 0 var(--ink)}
 .tab{white-space:nowrap;padding:10px 4px}.tab i{display:inline-block}
+
+/* 글꼴: 나눔스퀘어라운드 (불러오지 못하면 Pretendard) */
+body{font-family:'NanumSquareRound','Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+h1,h2,h3,.brand,.btn,.tab,.chip,.price,.stat b,.hero .big,#cele .amt,#entry h1,.ask b,.lab,label.f span,.tag,.ic,#saved,.tile b,.rcard .q,.feat b,summary,.moments-t,.slogan,.bubble,.eyebrow,.menu a,.note,.hb em,.hb strong,.tile span,.rcard small,.rcard .eq span,.flinks a,.persona h3,#cele .eq span,#entry .pt b,.rcard.empty{font-weight:800;letter-spacing:-.01em}
+.tab,.chip,.menu a,.tile span,.rcard small,.flinks a,.hb em{font-weight:700}
